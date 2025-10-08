@@ -1,5 +1,12 @@
 The FA Checkpoint Checker helps tracking people along a sequence of checkpoints with several checkers in parallel.
 
+## Install
+
+QR checklist App is best executed in (mobile) **Chrome** or **Firefox**. Make sure to call it via one of these two browsers to make sure, that you get decent access to your device's camera. Also, You might want to use this webpage like a native app - you can achieve this via _Add to Home screen_. The particular wording of this option might vary from Linux to MacOS, iOS to Android, Firefox to Chrome:
+
+![install](https://github.com/user-attachments/assets/1ab2c093-8765-48e8-a76b-b4048ed29e02)
+
+
 ## General Concept for Checkpoints:
 
 A checkpoint is a named collection of persons. A checkpoint usually refers to a given domain of viable persons, which is fixed at creation time of a checkpoint. 
