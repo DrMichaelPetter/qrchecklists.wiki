@@ -39,7 +39,8 @@ Starting from an existing checkpoint, you may create a _Follow-up Checkpoint_ vi
 ## Sharing Checkpoints via Cloud
 
 ### Sharing in General
-- You can share a checkpoint via _share_ <img height="32" alt="share" src="https://github.com/user-attachments/assets/f0faee03-b1a9-4d28-9ed7-80f7fe811abc" /> under a handle (hashtag+name) as a copy of the current checkpoint, duplicating its currently checked entries and its domain. _The original checklist lives on separately and may be deleted without consequences to the shared checkpoint_
+- You can publish a checkpoint via _share_ <img height="32" alt="share" src="https://github.com/user-attachments/assets/f0faee03-b1a9-4d28-9ed7-80f7fe811abc" /> under a handle (hashtag+name) as a copy of the current checkpoint, duplicating its currently checked entries and its domain. _The original checklist lives on separately and may be deleted without consequences to the shared checkpoint_
+- In the subscription management, you can retrieve a URL for sharing specific subscriptions with other users
 - Other contributors can subscribe to the same list via the _Subscriptions_ menu or via _Manage Checkpoint Subscriptions_ on the home page
 - Contributors can locally modify their instance of the checkpoint - these modifications are at first not visible to other contributors
 - Contributors can choose to publish their changes by pressing synchronize <img height="32" alt="synch" src="https://github.com/user-attachments/assets/b1bbb93a-2ab9-4d9b-a53f-f9bfc19d7a44" /> to push their changes to the cloud
